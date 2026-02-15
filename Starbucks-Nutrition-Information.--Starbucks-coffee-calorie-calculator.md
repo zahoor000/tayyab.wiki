@@ -1,0 +1,1 @@
+This up-to-date and defined guide explains how the Starbucks food [calculator](https://starbucksfoodcalculator.com/) works, why it makes sense, and how it fits into modern ingestion practices. Whether you care about fitness, sustainability, or simply want the ability to read what you eat, this text takes you through it all clearly and straightforwardly. 
