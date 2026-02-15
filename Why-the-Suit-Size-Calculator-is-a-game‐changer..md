@@ -1,1 +1,1 @@
-In this up-to-date manual, we’ll show you the way to calculate[calculate](https://suitsizingtool.com/) your in shape, perceive key measurements, and get expert-looking consequences without leaving your house.
+In this up-to-date manual, we’ll show you the way to [calculate](https://suitsizingtool.com/) your in shape, perceive key measurements, and get expert-looking results without leaving your house.
